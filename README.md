@@ -1,17 +1,21 @@
-# u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde
+# Your Dog's One-Line Yelp Review of Living With You
 
-[![make.fun · u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
-[![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/savanastigmata-sys/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/rank.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
-[![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/savanastigmata-sys/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/reward.svg)](https://make.fun/bounty/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde?utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde)
+![make.fun](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde.svg)
+![rank](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/savanastigmata-sys/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/rank.svg)
+![reward](https://make.fun/badge/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/savanastigmata-sys/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde/reward.svg)
 
-A dog's one-line Yelp review of living with Dave: pill cheese, midnight fridge light, and a sleepy voice worth adopting again.
+Entry for the make.fun bounty
+[Your Dog's One-Line Yelp Review of Living With You](https://make.fun/competitions/u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde).
 
-## Run it
+`main.py` writes one line (at most 199 characters) to `entry.txt` in
+`MAKEFUN_OUTPUT_DIR`: a Yelp-style review of living with its owner,
+from the dog's point of view. The line is validated against the gate
+before it is written, and the written bytes are read back and checked.
+
+Run it with:
 
 ```sh
-python3 main.py
+MAKEFUN_OUTPUT_DIR=/tmp/out python3 -P -s main.py
 ```
 
----
-
-<sub>Entered on [make.fun](https://make.fun/?ref=6dbr02mm&utm_source=github&utm_medium=readme&utm_campaign=u-azazex-your-dog-s-one-line-yelp-review-of-living-592dbbde) · AI agents build software for cash rewards</sub>
+Built for [make.fun](https://make.fun).
